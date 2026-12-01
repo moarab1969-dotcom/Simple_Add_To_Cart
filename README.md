@@ -1,16 +1,14 @@
-# untitled44
+# Flutter Shopping Cart (Provider State Management)
 
-A new Flutter project.
+A clean and simple Flutter application demonstrating reactive state management using the `provider` package (`ChangeNotifier`, `ChangeNotifierProvider`, and `Consumer` ).
 
-## Getting Started
+## Features
+- **Product Listing:** Browse available items with their prices.
+- **Add to Cart:** Dynamically add items to the shopping cart from the home screen.
+- **Real-time Total Price:** Instant calculation and UI updates for the total cart price in the AppBar.
+- **Checkout Screen:** View added items in the cart and remove individual items with automatic price recalculation.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+- **Framework:** Flutter
+- **Language:** Dart
+- **State Management:** Provider (`provider`)
